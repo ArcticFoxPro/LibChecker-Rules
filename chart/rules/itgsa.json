@@ -1,6 +1,6 @@
 {
     "id": "official.itgsa",
-    "revision": 5,
+    "revision": 6,
     "source": "official",
     "title": {
         "translations": {
@@ -141,6 +141,24 @@
                                         "operator": "equal",
                                         "value": "Lcom/os/widget/SecurityPasteView;"
                                     }
+                                },
+                                {
+                                    "stringConstants": [
+                                        "os.intent.action.request_security_clip"
+                                    ],
+                                    "methodReferences": [
+                                        {
+                                            "definingClass": "Landroid/content/Intent;",
+                                            "name": "<init>",
+                                            "parameterTypes": [
+                                                "Ljava/lang/String;"
+                                            ]
+                                        },
+                                        {
+                                            "definingClass": "Landroid/content/Intent;",
+                                            "name": "setAction"
+                                        }
+                                    ]
                                 }
                             ]
                         }
